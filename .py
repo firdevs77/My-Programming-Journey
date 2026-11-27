@@ -1,3 +1,4 @@
+BASİT HESAP MAKİNESİ UYGULAMASI
 import tkinter as tk
 import ast
 import operator
