@@ -1,0 +1,143 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: #f5efe5;
+    font-family: Georgia, serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    color: #4b1428;
+}
+
+.game-container {
+    width: 100%;
+    max-width: 650px;
+    text-align: center;
+    padding: 35px;
+    background: #fffaf2;
+    border: 1px solid #d7bd8a;
+    border-radius: 18px;
+    box-shadow: 0 10px 35px rgba(75, 20, 40, 0.12);
+}
+
+h1 {
+    font-size: 30px;
+    letter-spacing: 2px;
+    color: #651d36;
+    margin-bottom: 12px;
+}
+
+.game-container p {
+    color: #8b6b5c;
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.game-info {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+.game-info span {
+    background: #f0e4d4;
+    color: #651d36;
+    padding: 12px 16px;
+    border-radius: 9px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.game-board {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 12px;
+    margin-bottom: 28px;
+}
+
+.card {
+    aspect-ratio: 3 / 4;
+    background: linear-gradient(145deg, #7b263e, #4b1428);
+    border: 2px solid #c6a15b;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 38px;
+    cursor: pointer;
+    color: #e7c77e;
+    box-shadow: 0 5px 12px rgba(75, 20, 40, 0.2);
+    transition: transform 0.25s, background 0.25s;
+    position: relative;
+}
+
+.card::before {
+    content: "❧";
+    font-size: 38px;
+    color: #e7c77e;
+}
+
+.card.flipped,
+.card.matched {
+    background: #fffaf2;
+    transform: scale(1.03);
+}
+
+.card.flipped::before,
+.card.matched::before {
+    display: none;
+}
+
+.card.matched {
+    border-color: #c6a15b;
+    box-shadow: 0 0 12px rgba(198, 161, 91, 0.5);
+    cursor: default;
+}
+
+#newGame {
+    background: #651d36;
+    color: #fffaf2;
+    border: 2px solid #c6a15b;
+    padding: 13px 35px;
+    border-radius: 25px;
+    font-size: 16px;
+    font-family: Georgia, serif;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+#newGame:hover {
+    background: #8a304d;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 500px) {
+    .game-container {
+        padding: 20px 12px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    .game-board {
+        gap: 7px;
+    }
+
+    .card {
+        font-size: 27px;
+    }
+
+    .game-info span {
+        font-size: 12px;
+        padding: 9px;
+    }
+}
