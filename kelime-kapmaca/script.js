@@ -64,7 +64,7 @@ const questions = [
     { text: "TABAK KATLISI", answer: "Kabak tatlısı" },
     { text: "KAL BAYMAK", answer: "Bal kaymak" },
     { text: "KENCERE POLU", answer: "Pencere kolu" },
-    { text: "KANKA BART", answer: "Banka kartı" },
+    { text: "KANKA BARTI", answer: "Banka kartı" },
     { text: "FASA KİŞİ", answer: "Kasa fişi" },
     { text: "BAM TUĞDAY", answer: "Tam buğday" },
     { text: "KÖĞ ÇİFTE", answer: "Çiğ köfte" },
@@ -76,6 +76,8 @@ const questions = [
     { text: "DANBIL", answer: "Dambıl" },
     { text: "FAİK SAİT ANASIYANIK", answer: "Sait Faik Abasıyanık" },
     { text: "LÜTFÜ ZİVANELİ", answer: "Zülfü Livaneli" }
+    { text: "IRAFİK TIŞIĞI", answer: "Trafik Işığı" },
+    
 ];
 
 
