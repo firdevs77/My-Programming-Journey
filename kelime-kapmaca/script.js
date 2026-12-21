@@ -75,7 +75,7 @@ const questions = [
     { text: "FİKÇİ TÜRBET", answer: "Tüpçü Fikret" },
     { text: "DANBIL", answer: "Dambıl" },
     { text: "FAİK SAİT ANASIYANIK", answer: "Sait Faik Abasıyanık" },
-    { text: "LÜTFÜ ZİVANELİ", answer: "Zülfü Livaneli" }
+    { text: "LÜTFÜ ZİVANELİ", answer: "Zülfü Livaneli" },
     { text: "IRAFİK TIŞIĞI", answer: "Trafik Işığı" },
     
 ];
